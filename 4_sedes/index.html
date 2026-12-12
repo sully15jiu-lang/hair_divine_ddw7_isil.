@@ -24,7 +24,44 @@
       <a href="../index.html#cita" class="btn-reservar">Reservar cita</a>
     </div>
   </nav>
-
+<div class="wrap container">
+    <div class="section-title">Nuestras 5 sedes</div>
+    <div class="sedes-buscador">
+      <select class="form-select w-auto" onchange="filtrarSede(this.value)">
+        <option value="">Escribe tu distrito ▾</option>
+        <option value="miraflores">Miraflores</option>
+        <option value="barranco">Barranco</option>
+        <option value="san-isidro">San Isidro</option>
+        <option value="surco">Santiago de Surco</option>
+        <option value="centro">Centro de Lima</option>
+      </select>
+    </div>
+    <div class="sedes-layout">
+      <img src="../img/sede1.jpg" alt="Sede principal" class="mapa-ph" style="width:100%;min-height:420px;object-fit:cover;border-radius:6px;">
+      <div class="sedes-lista" id="sedes-lista">
+        <div class="sede-item" data-sede="miraflores">
+          <img src="../img/sede1.jpg" alt="Miraflores" style="width:100%;height:160px;object-fit:cover;border-radius:6px;margin-bottom:10px;">
+          <h3>Sede 1 — Miraflores</h3><div class="sede-meta"><span>📍 Cerca del Parque Kennedy</span><span>🕐 Lun–Sáb 9am–8pm</span><span>📞 <a href="tel:+51000000000">+51 000 000 000</a></span></div>
+        </div>
+        <div class="sede-item" data-sede="barranco">
+          <img src="../img/sede2.jpg" alt="Barranco" style="width:100%;height:160px;object-fit:cover;border-radius:6px;margin-bottom:10px;">
+          <h3>Sede 2 — Barranco</h3><div class="sede-meta"><span>📍 Cerca del Puente de los Suspiros</span><span>🕐 Lun–Sáb 10am–8pm</span><span>📞 <a href="tel:+51000000000">+51 000 000 000</a></span></div>
+        </div>
+        <div class="sede-item" data-sede="san-isidro">
+          <img src="../img/sede3.jpg" alt="San Isidro" style="width:100%;height:160px;object-fit:cover;border-radius:6px;margin-bottom:10px;">
+          <h3>Sede 3 — San Isidro</h3><div class="sede-meta"><span>📍 Cerca del Parque El Olivar</span><span>🕐 Lun–Sáb 9am–7pm</span><span>📞 <a href="tel:+51000000000">+51 000 000 000</a></span></div>
+        </div>
+        <div class="sede-item" data-sede="surco">
+          <img src="../img/sede4.jpg" alt="Santiago de Surco" style="width:100%;height:160px;object-fit:cover;border-radius:6px;margin-bottom:10px;">
+          <h3>Sede 4 — Santiago de Surco</h3><div class="sede-meta"><span>📍 Cerca del Jockey Plaza</span><span>🕐 Lun–Dom 10am–9pm</span><span>📞 <a href="tel:+51000000000">+51 000 000 000</a></span></div>
+        </div>
+        <div class="sede-item" data-sede="centro">
+          <img src="../img/sede5.jpg" alt="Centro de Lima" style="width:100%;height:160px;object-fit:cover;border-radius:6px;margin-bottom:10px;">
+          <h3>Sede 5 — Centro de Lima</h3><div class="sede-meta"><span>📍 Cerca de la Plaza de Armas</span><span>🕐 Lun–Sáb 9am–6pm</span><span>📞 <a href="tel:+51000000000">+51 000 000 000</a></span></div>
+        </div>
+      </div>
+    </div>
+  </div>
   <div class="wrap container">
     <div class="hero">
       <div class="hero-text">
@@ -36,11 +73,35 @@
           <a href="#sedes" class="btn-ghost">Ver sedes</a>
         </div>
       </div>
-      <div class="hero-media"><img src="../img/sedesmapa.jfif" alt="Mapa de las sedes" style="width:100%;height:100%;object-fit:cover;border-radius:6px;"></div>
+      <div class="hero-media"><img src="../img/croquis.png" alt="Mapa de las sedes" style="width:100%;height:100%;object-fit:cover;border-radius:6px;"></div>
     </div>
 
     <div id="sedes">
       <div class="section-title">Nuestras sedes</div>
+      <div class="tab-panel" id="tab-3">
+  <nav class="navbar-hd">
+    <div class="navbar-hd-inner">
+      <div class="nav-logo"><img src="img/logo.jpg" alt="Hair Divine" style="width:70px;height:70px;border-radius:50%;object-fit:cover;"></div>
+      <div class="nav-tabs-inline">
+        <button class="tab-btn" onclick="switchTab(0)">Inicio</button>
+        <button class="tab-btn" onclick="switchTab(1)">Servicios</button>
+        <button class="tab-btn" onclick="switchTab(2)">Reseñas</button>
+        <button class="tab-btn" onclick="switchTab(3)">Sedes</button>
+        <button class="tab-btn" onclick="switchTab(4)">Fidelidad y regalos</button>
+        <button class="tab-btn" onclick="switchTab(5)">Nosotros y blog</button>
+      </div>
+      <button class="btn-reservar btn btn-dark" onclick="irACita()">Reservar cita</button>
+    </div>
+  </nav>
+  
+  <footer class="site-footer">
+    <div><strong>Hair Divine</strong>Salón de belleza</div>
+    <div><a href="#" onclick="switchTab(1);return false">Servicios</a><a href="#" onclick="switchTab(2);return false">Reseñas</a><a href="#" onclick="switchTab(3);return false">Sedes</a></div>
+    <div><strong>Contacto</strong><a href="https://wa.me/51000000000" target="_blank">WhatsApp</a><a href="tel:+51000000000">Teléfono</a></div>
+    <div><a href="#">IG · Facebook · TikTok</a><span>© Hair Divine</span></div>
+    <button class="footer-wa" onclick="window.open('https://wa.me/51000000000','_blank')">💬 WhatsApp</button>
+  </footer>
+</div>
       <div class="cards-flex">
         <div class="card-foto-serv card"><img src="../img/sede1.jpg" alt="Sede Miraflores" style="width:100%;height:120px;object-fit:cover;"><div class="info"><strong>Miraflores</strong><p class="precio">Cerca del Parque Kennedy</p><p class="precio">Lun a Sáb: 9am - 8pm</p></div></div>
         <div class="card-foto-serv card"><img src="../img/sede2.jpg" alt="Sede Barranco" style="width:100%;height:120px;object-fit:cover;"><div class="info"><strong>Barranco</strong><p class="precio">Cerca del Puente de los Suspiros</p><p class="precio">Lun a Sáb: 10am - 8pm</p></div></div>
@@ -61,5 +122,18 @@
 
   <a class="wa-float" href="https://wa.me/51000000000" target="_blank">💬 WhatsApp</a>
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+  function filtrarSede(distrito) {
+    const sedes = document.querySelectorAll('.sede-item');
+
+    sedes.forEach(function (sede) {
+      if (distrito === '' || sede.dataset.sede === distrito) {
+        sede.style.display = 'block';   // la muestra
+      } else {
+        sede.style.display = 'none';    // la oculta
+      }
+    });
+  }
+</script>
 </body>
 </html>
